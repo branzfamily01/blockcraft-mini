@@ -1,0 +1,13 @@
+{
+  "name": "BlockCraft Mini",
+  "short_name": "BlockCraft",
+  "description": "オリジナルのブラウザ用ブロック建築ゲーム",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#8ed3ff",
+  "theme_color": "#72b84a",
+  "icons": [
+    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
